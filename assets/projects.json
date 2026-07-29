@@ -1,0 +1,95 @@
+[
+  {
+    "name": "cloudBIM",
+    "description": "Connects buildings, systems, assets and data through open standards, persistent identifiers, APIs, knowledge graphs and operational workflows.",
+    "category": "data",
+    "repo": "https://github.com/C4SBF/cloudBIM",
+    "site": "https://cloudbim.org/",
+    "featured": true
+  },
+  {
+    "name": "Semantic Buildings",
+    "description": "Explores practical integration of open semantic models to create useful knowledge for building design and operation.",
+    "category": "data",
+    "repo": "https://github.com/C4SBF/building-lifecycle-ontologies",
+    "featured": true,
+    "image": "https://static.wixstatic.com/media/06796a_395492a4ee76446c801d6ec2e0af8c8a~mv2.png/v1/fill/w_500,h_220,al_c,q_90/SemanticBlgs_stacked_1.png"
+  },
+  {
+    "name": "Connection Profiles for IBB",
+    "description": "Develops reusable connection profiles that link applications and data sources to interoperable building infrastructure.",
+    "category": "infrastructure",
+    "repo": "https://github.com/C4SBF/cp-ibb",
+    "featured": true,
+    "image": "https://static.wixstatic.com/media/06796a_a81b88788e5345298ffe3ec5ca560efb~mv2.png/v1/fill/w_500,h_220,al_c,q_90/IBB_1000x329_color.png"
+  },
+  {
+    "name": "Managed BACnet",
+    "description": "Addresses technical and implementation challenges for deploying BACnet in cloud-native and managed building environments.",
+    "category": "infrastructure",
+    "repo": "https://github.com/C4SBF/managed-bacnet",
+    "image": "https://static.wixstatic.com/media/06796a_7fa408daf25c425fb9fd6e2deba9a34f~mv2.png/v1/fill/w_500,h_220,al_c,q_90/Managed%20BACnet%20Logo.png"
+  },
+  {
+    "name": "OpenADR IBB",
+    "description": "Explores OpenADR integration patterns for interoperable building infrastructure and grid interaction.",
+    "category": "infrastructure",
+    "repo": "https://github.com/C4SBF/openadr-ibb"
+  },
+  {
+    "name": "UDMI",
+    "description": "A specification and toolset for IoT devices to communicate with and receive instructions from a managing cloud platform.",
+    "category": "infrastructure",
+    "repo": "https://github.com/C4SBF/udmi"
+  },
+  {
+    "name": "TxO",
+    "description": "Develops open approaches for Total X of Ownership measures and decision-making across real estate and building portfolios.",
+    "category": "governance",
+    "repo": "https://github.com/C4SBF/txo"
+  },
+  {
+    "name": "CRE Data Governance",
+    "description": "Develops shared practices and resources for governance of commercial real estate and building data.",
+    "category": "governance",
+    "repo": "https://github.com/C4SBF/cre-data-governance"
+  },
+  {
+    "name": "Div2525",
+    "description": "Supports clearer specification and procurement of resources required to make buildings smarter.",
+    "category": "governance",
+    "repo": "https://github.com/C4SBF/div2525"
+  },
+  {
+    "name": "Open Building Stack",
+    "description": "Open components, simulators, command-line tools and demonstrations for interoperable building systems.",
+    "category": "infrastructure",
+    "repo": "https://github.com/C4SBF/obs-demo"
+  },
+  {
+    "name": "Digital Building Profiles",
+    "description": "A developing approach for describing the digital capabilities and characteristics of buildings.",
+    "category": "data"
+  },
+  {
+    "name": "Digital Twins for Open Buildings",
+    "description": "A community focused on digital twins that preserve openness, interoperability and lifecycle value.",
+    "category": "data"
+  },
+  {
+    "name": "Grid Interactive Buildings",
+    "description": "Explores open methods for buildings to interact with energy systems and markets.",
+    "category": "infrastructure"
+  },
+  {
+    "name": "Asset Leadership Standard",
+    "description": "Clarifies why connected assets matter to executive leadership, portfolios and external markets.",
+    "category": "governance",
+    "image": "https://static.wixstatic.com/media/06796a_0d1c0faf919f4eca839633a187ee8fdd~mv2.jpg/v1/fill/w_500,h_220,al_c,q_90/Asset%20Leadership%20Standard%20jpeg.jpg"
+  },
+  {
+    "name": "Young Professionals for Smarter Buildings",
+    "description": "A community for emerging professionals to participate in and shape open smarter-building work.",
+    "category": "community"
+  }
+]
